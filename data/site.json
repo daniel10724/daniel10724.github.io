@@ -1,0 +1,110 @@
+{
+    "profile":  {
+                    "name":  "Daniel Li",
+                    "role":  "Mechanical Engineer",
+                    "headline":  "Engineering products from first sketch to production.",
+                    "intro":  "I like building things from start to finish!",
+                    "email":  "lidaniel724@gmail.com",
+                    "location":  "",
+                    "avatar":  "",
+                    "cv":  "",
+                    "links":  [
+                                  {
+                                      "label":  "LinkedIn",
+                                      "url":  "https://www.linkedin.com/danielli3220"
+                                  },
+                                  {
+                                      "label":  "GitHub",
+                                      "url":  "https://github.com/"
+                                  }
+                              ],
+                    "focus":  [
+                                  {
+                                      "icon":  "cube",
+                                      "title":  "CAD \u0026 Design",
+                                      "text":  "Parametric part and assembly design built for manufacturing."
+                                  },
+                                  {
+                                      "icon":  "chart",
+                                      "title":  "Simulation",
+                                      "text":  "FEA, thermal and CFD studies that validate designs early."
+                                  },
+                                  {
+                                      "icon":  "cpu",
+                                      "title":  "Embedded \u0026 Controls",
+                                      "text":  "Firmware, sensing and control loops that run on real hardware."
+                                  },
+                                  {
+                                      "icon":  "gear",
+                                      "title":  "Test \u0026 Build",
+                                      "text":  "Prototyping, fixtures and test campaigns that close the loop."
+                                  }
+                              ]
+                },
+    "about":  {
+                  "headline":  "Beyond the engineering.",
+                  "portrait":  "",
+                  "bio":  "",
+                  "facts":  [
+
+                            ],
+                  "hobbies":  [
+
+                              ],
+                  "photos":  [
+
+                             ]
+              },
+    "projects":  [
+                     {
+                         "id":  "sample-slotted-disk",
+                         "title":  "Sample project: Slotted disk",
+                         "summary":  "A placeholder project showing the interactive 3D mesh viewer. Replace it with your own work using Edit site.",
+                         "year":  "2026",
+                         "role":  "Designer",
+                         "org":  "Sample",
+                         "tags":  [
+                                      "CAD",
+                                      "3D mesh",
+                                      "Sample"
+                                  ],
+                         "description":  "## What this is\n\nThis entry demonstrates the project page layout. Use Edit site, then Edit project to replace the text, upload photos and videos, attach supporting documents and add your own STL, GLB, OBJ or PLY models.\n\n## Try the viewer\n\n- Drag to orbit, scroll to zoom, right-drag to pan\n- Switch between Shaded, Mesh, Wireframe, X-ray and Height map\n- Use the section tool to slice the part along X, Y or Z",
+                         "cover":  "",
+                         "media":  [
+
+                                   ],
+                         "documents":  [
+
+                                       ],
+                         "models":  [
+                                        {
+                                            "title":  "Slotted disk",
+                                            "src":  "data/media/sample-slotted-disk.stl",
+                                            "format":  "stl",
+                                            "zUp":  true
+                                        }
+                                    ],
+                         "links":  [
+
+                                   ]
+                     }
+                 ],
+    "internships":  [
+                        {
+                            "company":  "Motorola Solutions",
+                            "role":  "Mechanical Hardware Engineer Intern",
+                            "period":  "Summer 2026",
+                            "summary":  "",
+                            "logo":  "data/media/406a5727-images.jpg",
+                            "id":  "motorola-solutions"
+                        },
+                        {
+                            "id":  "tesla",
+                            "company":  "Tesla",
+                            "role":  "Manufacturing Equipment Intern",
+                            "period":  "Fall 2026 - Winter 2027",
+                            "summary":  "Intern projects covering CAD, simulation, testing, and release documentation.",
+                            "logo":  "data/media/e0c13b70-Tesla_logo.png"
+                        }
+                    ]
+}
